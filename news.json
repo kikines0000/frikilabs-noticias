@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-11-26T09:38:34+01:00",
+  "actualizado": "2026-11-30T09:43:49+01:00",
   "items": [
+    {
+      "titulo": "Google ampliará la verificación por SMS para recuperar cuentas suspendidas por error",
+      "url": "https://t.me/frikilabs/55",
+      "fecha": "2026-11-30",
+      "cat": "ciber"
+    },
+    {
+      "titulo": "Juega a la Xbox en otra tele con una Raspberry Pi y Greenlight",
+      "url": "https://t.me/frikilabs/56",
+      "fecha": "2026-11-30",
+      "cat": "gadgets"
+    },
     {
       "titulo": "Home Assistant 2026.12 entra en beta: Cloud pasa a llamarse «Home Assistant Link»",
       "url": "https://t.me/frikilabs/53",
@@ -18,18 +30,6 @@
       "url": "https://t.me/frikilabs/50",
       "fecha": "2026-11-25",
       "cat": "domotica"
-    },
-    {
-      "titulo": "Lavadoras y hornos Bosch, Siemens y Neff en Home Assistant sin pasar por la nube",
-      "url": "https://t.me/frikilabs/51",
-      "fecha": "2026-11-25",
-      "cat": "domotica"
-    },
-    {
-      "titulo": "Gemini ya deja guardar el historial sin que tus chats entrenen a la IA",
-      "url": "https://t.me/frikilabs/52",
-      "fecha": "2026-11-25",
-      "cat": "ia"
     }
   ]
 }
