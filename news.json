@@ -1,6 +1,24 @@
 {
-  "actualizado": "2026-12-01T09:38:57+01:00",
+  "actualizado": "2026-12-02T09:39:36+01:00",
   "items": [
+    {
+      "titulo": "Medidor de CO2 casero con ESP32-C6 y pantalla e-ink que aguanta meses con pilas",
+      "url": "https://t.me/frikilabs/61",
+      "fecha": "2026-12-02",
+      "cat": "topes"
+    },
+    {
+      "titulo": "Sonoff lanza su primer medidor de consumo trifásico, con control local y Home Assistant",
+      "url": "https://t.me/frikilabs/62",
+      "fecha": "2026-12-02",
+      "cat": "domotica"
+    },
+    {
+      "titulo": "Google te dejará no entrenar su IA con tus búsquedas sin perder el historial",
+      "url": "https://t.me/frikilabs/63",
+      "fecha": "2026-12-02",
+      "cat": "ia"
+    },
     {
       "titulo": "Raspberry Pi OS cambia: imágenes nuevas cada día y sin navegador de serie",
       "url": "https://t.me/frikilabs/58",
@@ -12,24 +30,6 @@
       "url": "https://t.me/frikilabs/59",
       "fecha": "2026-12-01",
       "cat": "domotica"
-    },
-    {
-      "titulo": "Falsa alarma: la IA de Anthropic no ha roto el cifrado que protege internet",
-      "url": "https://t.me/frikilabs/60",
-      "fecha": "2026-12-01",
-      "cat": "ciber"
-    },
-    {
-      "titulo": "Google ampliará la verificación por SMS para recuperar cuentas suspendidas por error",
-      "url": "https://t.me/frikilabs/55",
-      "fecha": "2026-11-30",
-      "cat": "ciber"
-    },
-    {
-      "titulo": "Juega a la Xbox en otra tele con una Raspberry Pi y Greenlight",
-      "url": "https://t.me/frikilabs/56",
-      "fecha": "2026-11-30",
-      "cat": "gadgets"
     }
   ]
 }
