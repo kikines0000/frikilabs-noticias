@@ -1,6 +1,24 @@
 {
-  "actualizado": "2026-12-02T09:39:36+01:00",
+  "actualizado": "2026-12-03T09:45:14+01:00",
   "items": [
+    {
+      "titulo": "Home Assistant 2026.12 ya es estable: Cloud pasa a llamarse Link y los botones físicos hacen más",
+      "url": "https://t.me/frikilabs/64",
+      "fecha": "2026-12-03",
+      "cat": "domotica"
+    },
+    {
+      "titulo": "Google lanza Gemini 4 Live: su IA de voz responde hasta tres veces más rápido",
+      "url": "https://t.me/frikilabs/65",
+      "fecha": "2026-12-03",
+      "cat": "ia"
+    },
+    {
+      "titulo": "TNY-360 V2: un perro robot libre con ESP32-S3 que puedes imprimir en 3D",
+      "url": "https://t.me/frikilabs/66",
+      "fecha": "2026-12-03",
+      "cat": "topes"
+    },
     {
       "titulo": "Medidor de CO2 casero con ESP32-C6 y pantalla e-ink que aguanta meses con pilas",
       "url": "https://t.me/frikilabs/61",
@@ -11,24 +29,6 @@
       "titulo": "Sonoff lanza su primer medidor de consumo trifásico, con control local y Home Assistant",
       "url": "https://t.me/frikilabs/62",
       "fecha": "2026-12-02",
-      "cat": "domotica"
-    },
-    {
-      "titulo": "Google te dejará no entrenar su IA con tus búsquedas sin perder el historial",
-      "url": "https://t.me/frikilabs/63",
-      "fecha": "2026-12-02",
-      "cat": "ia"
-    },
-    {
-      "titulo": "Raspberry Pi OS cambia: imágenes nuevas cada día y sin navegador de serie",
-      "url": "https://t.me/frikilabs/58",
-      "fecha": "2026-12-01",
-      "cat": "topes"
-    },
-    {
-      "titulo": "HA-Pocket: Home Assistant en un móvil Android viejo, sin root (beta)",
-      "url": "https://t.me/frikilabs/59",
-      "fecha": "2026-12-01",
       "cat": "domotica"
     }
   ]
