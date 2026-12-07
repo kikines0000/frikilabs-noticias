@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-04T09:44:06+01:00",
+  "actualizado": "2026-12-07T09:43:30+01:00",
   "items": [
+    {
+      "titulo": "OpenAI y Anthropic confirman que su IA encontró debilidades en el cifrado de internet",
+      "url": "https://t.me/frikilabs/70",
+      "fecha": "2026-12-07",
+      "cat": "ciber"
+    },
+    {
+      "titulo": "M5Stack CoreP4X: ESP32-P4 con pantalla táctil, Ethernet, micrófonos y altavoz por 59 dólares",
+      "url": "https://t.me/frikilabs/71",
+      "fecha": "2026-12-07",
+      "cat": "topes"
+    },
     {
       "titulo": "Home Assistant estrena en beta un instalador de escritorio para Windows, macOS y Linux",
       "url": "https://t.me/frikilabs/67",
@@ -18,18 +30,6 @@
       "url": "https://t.me/frikilabs/69",
       "fecha": "2026-12-04",
       "cat": "domotica"
-    },
-    {
-      "titulo": "Home Assistant 2026.12 ya es estable: Cloud pasa a llamarse Link y los botones físicos hacen más",
-      "url": "https://t.me/frikilabs/64",
-      "fecha": "2026-12-03",
-      "cat": "domotica"
-    },
-    {
-      "titulo": "Google lanza Gemini 4 Live: su IA de voz responde hasta tres veces más rápido",
-      "url": "https://t.me/frikilabs/65",
-      "fecha": "2026-12-03",
-      "cat": "ia"
     }
   ]
 }
