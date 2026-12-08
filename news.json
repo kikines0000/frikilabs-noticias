@@ -1,6 +1,24 @@
 {
-  "actualizado": "2026-12-07T09:43:30+01:00",
+  "actualizado": "2026-12-08T09:37:25+01:00",
   "items": [
+    {
+      "titulo": "La Raspberry Pi 5 ya puede suspenderse a RAM (versión preliminar)",
+      "url": "https://t.me/frikilabs/72",
+      "fecha": "2026-12-08",
+      "cat": "topes"
+    },
+    {
+      "titulo": "WeAct ESP32-S31 Core Board: wifi 6, Bluetooth 5.4 y Zigbee/Thread en una placa de 11 dólares",
+      "url": "https://t.me/frikilabs/73",
+      "fecha": "2026-12-08",
+      "cat": "topes"
+    },
+    {
+      "titulo": "Google deja de actualizar los Pixel 6 y Pixel 6 Pro",
+      "url": "https://t.me/frikilabs/74",
+      "fecha": "2026-12-08",
+      "cat": "gadgets"
+    },
     {
       "titulo": "OpenAI y Anthropic confirman que su IA encontró debilidades en el cifrado de internet",
       "url": "https://t.me/frikilabs/70",
@@ -12,24 +30,6 @@
       "url": "https://t.me/frikilabs/71",
       "fecha": "2026-12-07",
       "cat": "topes"
-    },
-    {
-      "titulo": "Home Assistant estrena en beta un instalador de escritorio para Windows, macOS y Linux",
-      "url": "https://t.me/frikilabs/67",
-      "fecha": "2026-12-04",
-      "cat": "domotica"
-    },
-    {
-      "titulo": "SPI2HDMI: un módulo de 10 dólares para que tu ESP32 saque imagen por HDMI",
-      "url": "https://t.me/frikilabs/68",
-      "fecha": "2026-12-04",
-      "cat": "topes"
-    },
-    {
-      "titulo": "OpenDisplay, el estándar abierto para pantallas de tinta electrónica, pasa a la fundación de Home Assistant",
-      "url": "https://t.me/frikilabs/69",
-      "fecha": "2026-12-04",
-      "cat": "domotica"
     }
   ]
 }
