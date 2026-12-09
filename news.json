@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-08T09:37:25+01:00",
+  "actualizado": "2026-12-09T09:44:45+01:00",
   "items": [
+    {
+      "titulo": "Espressif presenta MiniHub: un hub domótico local en un solo chip ESP32-S31",
+      "url": "https://t.me/frikilabs/75",
+      "fecha": "2026-12-09",
+      "cat": "domotica"
+    },
+    {
+      "titulo": "Meta lanza en España Muse, su agente de IA que hace gestiones por ti",
+      "url": "https://t.me/frikilabs/76",
+      "fecha": "2026-12-09",
+      "cat": "ia"
+    },
     {
       "titulo": "La Raspberry Pi 5 ya puede suspenderse a RAM (versión preliminar)",
       "url": "https://t.me/frikilabs/72",
@@ -18,18 +30,6 @@
       "url": "https://t.me/frikilabs/74",
       "fecha": "2026-12-08",
       "cat": "gadgets"
-    },
-    {
-      "titulo": "OpenAI y Anthropic confirman que su IA encontró debilidades en el cifrado de internet",
-      "url": "https://t.me/frikilabs/70",
-      "fecha": "2026-12-07",
-      "cat": "ciber"
-    },
-    {
-      "titulo": "M5Stack CoreP4X: ESP32-P4 con pantalla táctil, Ethernet, micrófonos y altavoz por 59 dólares",
-      "url": "https://t.me/frikilabs/71",
-      "fecha": "2026-12-07",
-      "cat": "topes"
     }
   ]
 }
