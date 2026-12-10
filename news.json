@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-09T09:44:45+01:00",
+  "actualizado": "2026-12-10T09:47:31+01:00",
   "items": [
+    {
+      "titulo": "Un complemento de Home Assistant actualiza los Shelly Gen2+ que no tienen internet",
+      "url": "https://t.me/frikilabs/78",
+      "fecha": "2026-12-10",
+      "cat": "domotica"
+    },
+    {
+      "titulo": "Elecrow ThinkNode M8: un reloj Meshtastic con tinta electrónica y GPS para mandar mensajes sin cobertura",
+      "url": "https://t.me/frikilabs/79",
+      "fecha": "2026-12-10",
+      "cat": "topes"
+    },
     {
       "titulo": "Espressif presenta MiniHub: un hub domótico local en un solo chip ESP32-S31",
       "url": "https://t.me/frikilabs/75",
@@ -18,18 +30,6 @@
       "url": "https://t.me/frikilabs/72",
       "fecha": "2026-12-08",
       "cat": "topes"
-    },
-    {
-      "titulo": "WeAct ESP32-S31 Core Board: wifi 6, Bluetooth 5.4 y Zigbee/Thread en una placa de 11 dólares",
-      "url": "https://t.me/frikilabs/73",
-      "fecha": "2026-12-08",
-      "cat": "topes"
-    },
-    {
-      "titulo": "Google deja de actualizar los Pixel 6 y Pixel 6 Pro",
-      "url": "https://t.me/frikilabs/74",
-      "fecha": "2026-12-08",
-      "cat": "gadgets"
     }
   ]
 }
