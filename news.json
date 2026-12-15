@@ -1,6 +1,24 @@
 {
-  "actualizado": "2026-12-10T09:47:31+01:00",
+  "actualizado": "2026-12-15T09:38:07+01:00",
   "items": [
+    {
+      "titulo": "Shelly avisa de un fallo sin parche en los Shelly Gen1 con MQTT activado",
+      "url": "https://t.me/frikilabs/82",
+      "fecha": "2026-12-15",
+      "cat": "ciber"
+    },
+    {
+      "titulo": "Pironman 5 Ultra: caja para Raspberry Pi 5 con batería integrada y dos ranuras NVMe",
+      "url": "https://t.me/frikilabs/83",
+      "fecha": "2026-12-15",
+      "cat": "topes"
+    },
+    {
+      "titulo": "Google convierte Gemini en un agente que trabaja por ti y te avisa él solo",
+      "url": "https://t.me/frikilabs/84",
+      "fecha": "2026-12-15",
+      "cat": "ia"
+    },
     {
       "titulo": "Un complemento de Home Assistant actualiza los Shelly Gen2+ que no tienen internet",
       "url": "https://t.me/frikilabs/78",
@@ -11,24 +29,6 @@
       "titulo": "Elecrow ThinkNode M8: un reloj Meshtastic con tinta electrónica y GPS para mandar mensajes sin cobertura",
       "url": "https://t.me/frikilabs/79",
       "fecha": "2026-12-10",
-      "cat": "topes"
-    },
-    {
-      "titulo": "Espressif presenta MiniHub: un hub domótico local en un solo chip ESP32-S31",
-      "url": "https://t.me/frikilabs/75",
-      "fecha": "2026-12-09",
-      "cat": "domotica"
-    },
-    {
-      "titulo": "Meta lanza en España Muse, su agente de IA que hace gestiones por ti",
-      "url": "https://t.me/frikilabs/76",
-      "fecha": "2026-12-09",
-      "cat": "ia"
-    },
-    {
-      "titulo": "La Raspberry Pi 5 ya puede suspenderse a RAM (versión preliminar)",
-      "url": "https://t.me/frikilabs/72",
-      "fecha": "2026-12-08",
       "cat": "topes"
     }
   ]
