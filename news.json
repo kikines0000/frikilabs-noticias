@@ -1,6 +1,24 @@
 {
-  "actualizado": "2026-12-16T09:46:57+01:00",
+  "actualizado": "2026-12-17T09:42:01+01:00",
   "items": [
+    {
+      "titulo": "ESPHome 2026.12 ya es estable: tu configuración puede ir guardada dentro del propio aparato",
+      "url": "https://t.me/frikilabs/88",
+      "fecha": "2026-12-17",
+      "cat": "domotica"
+    },
+    {
+      "titulo": "Una Raspberry Pi Zero W ya habla ESP-NOW con tus ESP32, sin placa puente",
+      "url": "https://t.me/frikilabs/89",
+      "fecha": "2026-12-17",
+      "cat": "topes"
+    },
+    {
+      "titulo": "Ciberataque a Redsys: qué tarjetas pueden estar afectadas y qué hacer",
+      "url": "https://t.me/frikilabs/90",
+      "fecha": "2026-12-17",
+      "cat": "ciber"
+    },
     {
       "titulo": "Zemismart S2K: interruptor de pared Zigbee con pantalla a color que funciona con Home Assistant",
       "url": "https://t.me/frikilabs/85",
@@ -11,24 +29,6 @@
       "titulo": "Sonocotta HiFi-ESP32-Input: lleva el sonido de tu tocadiscos a Home Assistant con un ESP32",
       "url": "https://t.me/frikilabs/86",
       "fecha": "2026-12-16",
-      "cat": "topes"
-    },
-    {
-      "titulo": "DeepSeek lanza V4.1-Flash-1214, un nuevo modelo de IA con los pesos abiertos",
-      "url": "https://t.me/frikilabs/87",
-      "fecha": "2026-12-16",
-      "cat": "ia"
-    },
-    {
-      "titulo": "Shelly avisa de un fallo sin parche en los Shelly Gen1 con MQTT activado",
-      "url": "https://t.me/frikilabs/82",
-      "fecha": "2026-12-15",
-      "cat": "ciber"
-    },
-    {
-      "titulo": "Pironman 5 Ultra: caja para Raspberry Pi 5 con batería integrada y dos ranuras NVMe",
-      "url": "https://t.me/frikilabs/83",
-      "fecha": "2026-12-15",
       "cat": "topes"
     }
   ]
