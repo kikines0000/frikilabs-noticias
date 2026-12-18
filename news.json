@@ -1,6 +1,24 @@
 {
-  "actualizado": "2026-12-17T09:42:01+01:00",
+  "actualizado": "2026-12-18T09:38:26+01:00",
   "items": [
+    {
+      "titulo": "Works with Home Assistant cierra 2026 con 538 dispositivos certificados (el triple que hace un año)",
+      "url": "https://t.me/frikilabs/92",
+      "fecha": "2026-12-18",
+      "cat": "domotica"
+    },
+    {
+      "titulo": "Hardkernel lanza la ODROID-R1: placa Cortex-A78 con red 2,5GbE y ranura M.2 NVMe desde 92 $",
+      "url": "https://t.me/frikilabs/93",
+      "fecha": "2026-12-18",
+      "cat": "topes"
+    },
+    {
+      "titulo": "OpenAI estrena app de ChatGPT para Apple Watch y añade control de luces de Apple Home en iPhone",
+      "url": "https://t.me/frikilabs/94",
+      "fecha": "2026-12-18",
+      "cat": "ia"
+    },
     {
       "titulo": "ESPHome 2026.12 ya es estable: tu configuración puede ir guardada dentro del propio aparato",
       "url": "https://t.me/frikilabs/88",
@@ -11,24 +29,6 @@
       "titulo": "Una Raspberry Pi Zero W ya habla ESP-NOW con tus ESP32, sin placa puente",
       "url": "https://t.me/frikilabs/89",
       "fecha": "2026-12-17",
-      "cat": "topes"
-    },
-    {
-      "titulo": "Ciberataque a Redsys: qué tarjetas pueden estar afectadas y qué hacer",
-      "url": "https://t.me/frikilabs/90",
-      "fecha": "2026-12-17",
-      "cat": "ciber"
-    },
-    {
-      "titulo": "Zemismart S2K: interruptor de pared Zigbee con pantalla a color que funciona con Home Assistant",
-      "url": "https://t.me/frikilabs/85",
-      "fecha": "2026-12-16",
-      "cat": "domotica"
-    },
-    {
-      "titulo": "Sonocotta HiFi-ESP32-Input: lleva el sonido de tu tocadiscos a Home Assistant con un ESP32",
-      "url": "https://t.me/frikilabs/86",
-      "fecha": "2026-12-16",
       "cat": "topes"
     }
   ]
