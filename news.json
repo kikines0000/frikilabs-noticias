@@ -1,6 +1,24 @@
 {
-  "actualizado": "2026-12-18T09:38:26+01:00",
+  "actualizado": "2026-12-21T09:44:13+01:00",
   "items": [
+    {
+      "titulo": "WLED pasa a la Open Home Foundation y su creador trabajará a tiempo completo",
+      "url": "https://t.me/frikilabs/95",
+      "fecha": "2026-12-21",
+      "cat": "domotica"
+    },
+    {
+      "titulo": "LILYGO T-CAN485 C5: placa ESP32-C5 con Ethernet, RS485, bus CAN y Zigbee/Thread desde 27 $",
+      "url": "https://t.me/frikilabs/96",
+      "fecha": "2026-12-21",
+      "cat": "gadgets"
+    },
+    {
+      "titulo": "OpenAI afirma haber resuelto la conjetura de Birch y Swinnerton-Dyer, uno de los Problemas del Milenio",
+      "url": "https://t.me/frikilabs/97",
+      "fecha": "2026-12-21",
+      "cat": "ia"
+    },
     {
       "titulo": "Works with Home Assistant cierra 2026 con 538 dispositivos certificados (el triple que hace un año)",
       "url": "https://t.me/frikilabs/92",
@@ -11,24 +29,6 @@
       "titulo": "Hardkernel lanza la ODROID-R1: placa Cortex-A78 con red 2,5GbE y ranura M.2 NVMe desde 92 $",
       "url": "https://t.me/frikilabs/93",
       "fecha": "2026-12-18",
-      "cat": "topes"
-    },
-    {
-      "titulo": "OpenAI estrena app de ChatGPT para Apple Watch y añade control de luces de Apple Home en iPhone",
-      "url": "https://t.me/frikilabs/94",
-      "fecha": "2026-12-18",
-      "cat": "ia"
-    },
-    {
-      "titulo": "ESPHome 2026.12 ya es estable: tu configuración puede ir guardada dentro del propio aparato",
-      "url": "https://t.me/frikilabs/88",
-      "fecha": "2026-12-17",
-      "cat": "domotica"
-    },
-    {
-      "titulo": "Una Raspberry Pi Zero W ya habla ESP-NOW con tus ESP32, sin placa puente",
-      "url": "https://t.me/frikilabs/89",
-      "fecha": "2026-12-17",
       "cat": "topes"
     }
   ]
