@@ -1,6 +1,24 @@
 {
-  "actualizado": "2026-12-22T09:44:20+01:00",
+  "actualizado": "2026-12-23T09:46:39+01:00",
   "items": [
+    {
+      "titulo": "FeatherS31[D]: nueva placa ESP32-S31 en formato Feather con Wi-Fi 6 y Zigbee/Thread/Matter por 27 $",
+      "url": "https://t.me/frikilabs/101",
+      "fecha": "2026-12-23",
+      "cat": "domotica"
+    },
+    {
+      "titulo": "Raspberry Pi 5: por qué 2 núcleos rinden más que 4 al ejecutar IA en local",
+      "url": "https://t.me/frikilabs/102",
+      "fecha": "2026-12-23",
+      "cat": "ia"
+    },
+    {
+      "titulo": "YouTube ya funciona en Android Auto: primeros coches compatibles y requisitos",
+      "url": "https://t.me/frikilabs/103",
+      "fecha": "2026-12-23",
+      "cat": "gadgets"
+    },
     {
       "titulo": "Home Assistant lanza «Home Assistant Installer», su app oficial gratuita para instalar HA sin complicaciones",
       "url": "https://t.me/frikilabs/98",
@@ -11,24 +29,6 @@
       "titulo": "Qingping CGG3T: nuevo sensor de temperatura y humedad con tinta electrónica y Matter sobre Thread",
       "url": "https://t.me/frikilabs/99",
       "fecha": "2026-12-22",
-      "cat": "gadgets"
-    },
-    {
-      "titulo": "La DGT sufre un ciberataque que limita miDGT y su Sede electrónica en plena Operación Navidad",
-      "url": "https://t.me/frikilabs/100",
-      "fecha": "2026-12-22",
-      "cat": "ciber"
-    },
-    {
-      "titulo": "WLED pasa a la Open Home Foundation y su creador trabajará a tiempo completo",
-      "url": "https://t.me/frikilabs/95",
-      "fecha": "2026-12-21",
-      "cat": "domotica"
-    },
-    {
-      "titulo": "LILYGO T-CAN485 C5: placa ESP32-C5 con Ethernet, RS485, bus CAN y Zigbee/Thread desde 27 $",
-      "url": "https://t.me/frikilabs/96",
-      "fecha": "2026-12-21",
       "cat": "gadgets"
     }
   ]
