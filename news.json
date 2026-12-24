@@ -1,6 +1,24 @@
 {
-  "actualizado": "2026-12-23T09:46:39+01:00",
+  "actualizado": "2026-12-24T09:42:44+01:00",
   "items": [
+    {
+      "titulo": "La Open Home Foundation hace balance de 2026: Matter en matter.js, Thread 1.4 y Zigbee sin pilas",
+      "url": "https://t.me/frikilabs/104",
+      "fecha": "2026-12-24",
+      "cat": "domotica"
+    },
+    {
+      "titulo": "Tres fallos graves en los robots aspiradores TP-Link Tapo RV20 Max y RV30 Max: actualiza ya",
+      "url": "https://t.me/frikilabs/105",
+      "fecha": "2026-12-24",
+      "cat": "ciber"
+    },
+    {
+      "titulo": "ESP32 Marauder v1.22.0: nueva versión estable con prueba Bluetooth BLERP, NimBLE 2 y mejoras en wardriving",
+      "url": "https://t.me/frikilabs/106",
+      "fecha": "2026-12-24",
+      "cat": "gadgets"
+    },
     {
       "titulo": "FeatherS31[D]: nueva placa ESP32-S31 en formato Feather con Wi-Fi 6 y Zigbee/Thread/Matter por 27 $",
       "url": "https://t.me/frikilabs/101",
@@ -12,24 +30,6 @@
       "url": "https://t.me/frikilabs/102",
       "fecha": "2026-12-23",
       "cat": "ia"
-    },
-    {
-      "titulo": "YouTube ya funciona en Android Auto: primeros coches compatibles y requisitos",
-      "url": "https://t.me/frikilabs/103",
-      "fecha": "2026-12-23",
-      "cat": "gadgets"
-    },
-    {
-      "titulo": "Home Assistant lanza «Home Assistant Installer», su app oficial gratuita para instalar HA sin complicaciones",
-      "url": "https://t.me/frikilabs/98",
-      "fecha": "2026-12-22",
-      "cat": "domotica"
-    },
-    {
-      "titulo": "Qingping CGG3T: nuevo sensor de temperatura y humedad con tinta electrónica y Matter sobre Thread",
-      "url": "https://t.me/frikilabs/99",
-      "fecha": "2026-12-22",
-      "cat": "gadgets"
     }
   ]
 }
