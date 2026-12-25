@@ -1,6 +1,24 @@
 {
-  "actualizado": "2026-12-24T09:42:44+01:00",
+  "actualizado": "2026-12-25T09:41:25+01:00",
   "items": [
+    {
+      "titulo": "SONOFF Dongle Max suma soporte de ESPHome para actuar también como proxy Bluetooth en Home Assistant",
+      "url": "https://t.me/frikilabs/107",
+      "fecha": "2026-12-25",
+      "cat": "domotica"
+    },
+    {
+      "titulo": "BeagleY-AI estrena Thames, un controlador 100 % abierto para su NPU de 4 TOPS en Linux",
+      "url": "https://t.me/frikilabs/108",
+      "fecha": "2026-12-25",
+      "cat": "ia"
+    },
+    {
+      "titulo": "Países Bajos ordena a Meta detener la venta de sus gafas inteligentes por vulnerar la privacidad",
+      "url": "https://t.me/frikilabs/109",
+      "fecha": "2026-12-25",
+      "cat": "gadgets"
+    },
     {
       "titulo": "La Open Home Foundation hace balance de 2026: Matter en matter.js, Thread 1.4 y Zigbee sin pilas",
       "url": "https://t.me/frikilabs/104",
@@ -12,24 +30,6 @@
       "url": "https://t.me/frikilabs/105",
       "fecha": "2026-12-24",
       "cat": "ciber"
-    },
-    {
-      "titulo": "ESP32 Marauder v1.22.0: nueva versión estable con prueba Bluetooth BLERP, NimBLE 2 y mejoras en wardriving",
-      "url": "https://t.me/frikilabs/106",
-      "fecha": "2026-12-24",
-      "cat": "gadgets"
-    },
-    {
-      "titulo": "FeatherS31[D]: nueva placa ESP32-S31 en formato Feather con Wi-Fi 6 y Zigbee/Thread/Matter por 27 $",
-      "url": "https://t.me/frikilabs/101",
-      "fecha": "2026-12-23",
-      "cat": "domotica"
-    },
-    {
-      "titulo": "Raspberry Pi 5: por qué 2 núcleos rinden más que 4 al ejecutar IA en local",
-      "url": "https://t.me/frikilabs/102",
-      "fecha": "2026-12-23",
-      "cat": "ia"
     }
   ]
 }
